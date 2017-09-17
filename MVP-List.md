@@ -43,8 +43,11 @@ Basejump, a clone of Basecamp, is a task manager app that allows users to manage
 
 ## Bonus
 
-**1. Upload Documents & Files**
+**1. New users invited by email**
+  * Admin of a company should be able to invite new users who do not need to go through the entire account setup process
+
+**2. Upload Documents & Files**
   * User is able to upload files, write documents, or link documents from google drive to a list
-  
-**2. Messaging within a list**
+
+**3. Messaging within a list**
   * User is able to message users associated with a list in real time
