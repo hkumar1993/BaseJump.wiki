@@ -1,7 +1,5 @@
 Welcome to the BaseJump wiki!
 
----
-
 # BaseJump Proposal
 * [MVP List](./MVP-List)
 * [Wireframes](./Wireframes)
