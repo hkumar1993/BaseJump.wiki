@@ -8,6 +8,7 @@
 |`name`| `string` | not null |
 |`username`| `string` | not null, indexed, unique |
 |`email`| `string` | not null, indexed, unique |
+|`avatar_url`| `string` |  |
 |`company`| `string` | not null |
 |`job_title`| `string` |  |
 |`admin`| `boolean` | default `false` |
@@ -68,6 +69,7 @@
 |`title`| `string` | not null |
 |`description`| `text` | |
 |`author_id`| `integer` | not null |
+|`done`| `boolean` | not null, default `false` |
 |`todolist_id`| `integer` | not null |
 |`due_date`| `datetime` |  |
 |`created_at`| `datetime` | not null |
