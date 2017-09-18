@@ -72,5 +72,8 @@
 ### Schedule
 ![Schedule](./images/wireframes/main-app/Schedule.png)
 
+#### Event View
+![Event_View](./images/wireframes/main-app/Event_View.png)
+
 #### New Event
 ![New_Event](./images/wireframes/main-app/New_Event.png)
