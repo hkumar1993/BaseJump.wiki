@@ -24,16 +24,16 @@
 #### Main
 * `Main`
   * `HomeViewContainer`
-    * State: `lists`
+    * State: `projects`
     * State: `session` >`currentUser` > `todos`
       * `HomeView`
-  * `ListItemContainer`
-    * `ListItemIndex` / `ListItem`
+  * `ProjectItemContainer`
+    * `ProjectItemIndex` / `ProjectItem`
 
-### ListViews
-* `ListContainer`
-  * State : `list`
-    * `list`
+### ProjectViews
+* `ProjectContainer`
+  * State : `project`
+    * `Project`
   * State : `tools`
     * 'toolItems'
 
