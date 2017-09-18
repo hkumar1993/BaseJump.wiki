@@ -21,3 +21,7 @@
 ![Password errors](./images/wireframes/landing-page/Password_errors.png)
 ##### Step 3 - Setup Teams
 ![Account Setup 3](./images/wireframes/landing-page/Account_Setup_3.png)
+##### Step 4 - Setup Projects
+![Account Setup 4](./images/wireframes/landing-page/Account_Setup_4.png)
+**Selecting a pre-made project**
+![Template Project Setup](./images/wireframes/landing-page/Template_project_setup.png)
